@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Continuum Player</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --fg: #111113;
+      --muted: #63636b;
+      --border: #e4e4e7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #09090b;
+        --surface: #111113;
+        --fg: #fafafa;
+        --muted: #8e8e93;
+        --border: #232326;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.7;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 28px;
+    }
+    h1 { font-size: 1.5rem; margin: 0 0 6px; letter-spacing: -0.02em; }
+    h2 { font-size: 1.05rem; margin: 28px 0 8px; }
+    p, li { font-size: 0.95rem; color: var(--fg); }
+    a { color: inherit; }
+    .meta { font-size: 0.85rem; color: var(--muted); margin-bottom: 24px; }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 32px 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Continuum Player プライバシーポリシー</h1>
+    <p class="meta">最終更新日: 2026年12月</p>
+    <p>Continuum Player（以下「本アプリ」）は、端末内のローカル動画・音声ファイルを再生するための、広告付き無料（アプリ内課金「Continuum Pro」で広告非表示）メディアプレイヤーです。</p>
+
+    <h2>1. 開発者によるデータ収集について</h2>
+    <p>本アプリ自体は、開発者が運営する外部サーバーを持たず、ユーザーのメディアファイル名、視聴履歴、プレイリスト、アプリ設定などを開発者へ送信・収集しません。これらのデータはすべて端末内のアプリ専用領域（DataStore / SharedPreferences）にのみ保存されます。</p>
+
+    <h2>2. 第三者による広告配信（Google AdMob）</h2>
+    <p>無料版の本アプリでは、ライブラリ・プレイリスト・設定画面に Google LLC の <strong>Google AdMob</strong>（Google Mobile Ads SDK および User Messaging Platform SDK）を利用したバナー広告を表示します（動画・音声の再生画面、ピクチャーインピクチャー画面、および Continuum Pro 購入後は広告を表示しません）。</p>
+    <p>広告配信、表示回数の制御、不正クリック検知および測定のため、Google および広告パートナーが以下の情報を取り扱う場合があります。</p>
+    <ul>
+      <li>広告識別子（Google Advertising ID / <code>AD_ID</code>）および端末・アプリの基本情報</li>
+      <li>IPアドレスに基づくおおよその地域情報</li>
+      <li>広告の表示・タップ等の操作情報、クラッシュ・パフォーマンス診断情報</li>
+    </ul>
+    <p>Google によるデータの取り扱いについては、<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a> および <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google の広告に関する説明</a> をご確認ください。</p>
+
+    <h2>3. アプリ内課金と購入管理（Google Play Billing / RevenueCat）</h2>
+    <p>広告非表示等の特典を提供する「Continuum Pro」の購入処理・購入状態の検証および購入の復元のために、<strong>Google Play Billing</strong> および <strong>RevenueCat</strong>（RevenueCat, Inc.）を利用しています。決済処理は Google Play により行われ、本アプリがクレジットカード番号等の決済情報を直接取得・保存することはありません。</p>
+    <p>課金状態の管理および購入復元のために、Google Play および RevenueCat が以下の情報を取り扱う場合があります。</p>
+    <ul>
+      <li>Google Play の取引トークン・購入履歴・サブスクリプション状態</li>
+      <li>RevenueCat が自動生成する匿名のアプリユーザー識別子およびアプリ基本情報</li>
+    </ul>
+    <p>RevenueCat によるデータの取り扱いについては、<a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a> をご確認ください。</p>
+
+    <h2>4. 同意管理とオプトアウト</h2>
+    <p>GDPR 等の同意要件が適用される地域では、初回起動時に Google User Messaging Platform (UMP) による同意フォームを表示します。一度選択した同意内容は、アプリ内の「設定 ＞ 広告のプライバシー設定」からいつでも変更できます。また Android 端末の「設定 ＞ Google ＞ 広告」から広告IDのリセットやパーソナライズ広告のオプトアウトを行えます。</p>
+
+    <h2>5. 権限の利用目的</h2>
+    <ul>
+      <li><strong>メディアアクセス権限（READ_MEDIA_VIDEO / READ_MEDIA_AUDIO / READ_MEDIA_VISUAL_USER_SELECTED / READ_EXTERNAL_STORAGE）および Storage Access Framework（フォルダ／ファイル選択）</strong>：端末内に保存された動画・音声ファイルの検索、サムネイル表示、再生のみを目的として使用します。</li>
+      <li><strong>通知権限（POST_NOTIFICATIONS）</strong>：バックグラウンド再生中のメディアコントロール通知、および再生終了後のファイル整理確認通知（設定で有効にした場合）を表示するために使用します。</li>
+      <li><strong>インターネット・ネットワーク・広告ID（INTERNET / ACCESS_NETWORK_STATE / com.google.android.gms.permission.AD_ID）</strong>：Google AdMob による広告の読み込み・表示、UMP 同意状態の取得、および Google Play Billing / RevenueCat による購入確認・復元にのみ使用します。</li>
+    </ul>
+
+    <h2>6. ファイル削除・ゴミ箱移動</h2>
+    <p>再生完了後の削除やゴミ箱への移動は、ユーザーが設定・操作した場合にのみ実行され、Android 標準の MediaStore 確認ダイアログを通じて処理されます。</p>
+
+    <hr />
+
+    <h1>Privacy Policy — Continuum Player</h1>
+    <p class="meta">Last updated: December 2026</p>
+    <p>Continuum Player is a free, ad-supported local media player for video and audio files stored on your device, with an optional Continuum Pro upgrade to remove ads.</p>
+
+    <h2>1. Developer Data Collection &amp; Local Storage</h2>
+    <p>Continuum Player does not operate its own backend servers and does not upload your media files, viewing history, playlists, folder URI permissions, or app settings. Those items remain strictly in private app storage on your device.</p>
+
+    <h2>2. Advertising &amp; Third-Party Services (Google AdMob)</h2>
+    <p>In the free version, navigation screens (Library, Playlists, Settings) display banner ads served by <strong>Google AdMob</strong> (Google Mobile Ads SDK and Google User Messaging Platform SDK). Ads are not shown on playback or Picture-in-Picture screens, or after upgrading to Continuum Pro.</p>
+    <p>Google and its advertising partners may collect and process certain data to deliver, personalize (where permitted), cap frequency, detect fraud, and measure ad performance:</p>
+    <ul>
+      <li>Device advertising identifier (<code>AD_ID</code>) and basic app/device metadata</li>
+      <li>Approximate location inferred from IP address</li>
+      <li>Ad impressions, interactions, and SDK diagnostic/crash telemetry</li>
+    </ul>
+    <p>For details on how Google uses information, please see the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google Uses Information in Advertising</a>.</p>
+
+    <h2>3. In-App Purchases &amp; Subscription Management (Google Play Billing / RevenueCat)</h2>
+    <p>To process and verify Continuum Pro purchases and restore entitlements, Continuum Player uses <strong>Google Play Billing</strong> and <strong>RevenueCat</strong> (RevenueCat, Inc.). All payment transactions are handled by Google Play; the app does not collect or store your credit card or billing details.</p>
+    <p>To manage entitlement status and restore purchases, Google Play and RevenueCat may process:</p>
+    <ul>
+      <li>Google Play purchase tokens, purchase history, and subscription status</li>
+      <li>An anonymous app user identifier generated by RevenueCat and basic app metadata</li>
+    </ul>
+    <p>For details on how RevenueCat handles data, please see the <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a>.</p>
+
+    <h2>4. Consent &amp; Opt-Out</h2>
+    <p>Where required by law (such as EEA/UK/Switzerland), a User Messaging Platform (UMP) consent dialog is presented on launch, and preferences can be updated anytime via <strong>Settings &gt; Ad privacy settings</strong>. Users can also reset or opt out of personalized advertising in Android system settings (<strong>Google &gt; Ads</strong>).</p>
+
+    <h2>5. Permissions Used</h2>
+    <ul>
+      <li><strong>Media Access (READ_MEDIA_VIDEO / READ_MEDIA_AUDIO / READ_MEDIA_VISUAL_USER_SELECTED / READ_EXTERNAL_STORAGE) and Storage Access Framework</strong>: Used solely to discover, display thumbnails for, and play local video and audio files chosen or stored on your device.</li>
+      <li><strong>Notifications (POST_NOTIFICATIONS)</strong>: Used to display playback controls during background playback and optional post-playback file cleanup reminders.</li>
+      <li><strong>Network &amp; Advertising ID (INTERNET / ACCESS_NETWORK_STATE / com.google.android.gms.permission.AD_ID)</strong>: Used solely by Google AdMob/UMP for ad delivery and consent status, and by Google Play Billing/RevenueCat for purchase verification and restoration.</li>
+    </ul>
+
+    <h2>6. File Removal</h2>
+    <p>Moving files to trash or deleting files after playback only runs when initiated by your settings and actions, using Android's standard MediaStore confirmation dialogs where required.</p>
+  </main>
+</body>
+</html>
